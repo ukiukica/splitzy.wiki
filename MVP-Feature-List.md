@@ -17,8 +17,14 @@
 * Create comments
 * Edit / Delete the comments they have created
 
-## Activity
-* A log of transactions between friends
+## Search
+* Search the database for users to add as friends
+* Search friends to add to a bill
 
 ## Friending
 * Add / Delete friends 
+
+## BONUS - Transaction History
+* A transaction is created when a bill is settled
+* View transactions
+* Delete transactions
