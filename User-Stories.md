@@ -47,4 +47,15 @@
 > > > * Once a user is a friend there should be a button I can click to remove that person from my friends list
 > > > > * So that I am able to have other users I am splitting bills with available to me in my friends list
 
+**Search**
+> * As a logged in user, I should be able to search the users in the database to add as a friend
+> > * As a logged in user, I should also be able to search my friends to add to a bill
+> > > * So that I am easily able to to find the users and friends I am wanting to add to bills
+
+**Transaction History - BONUS**
+> * As a logged in user, I should be able to view my history of settled bills I've been associated with
+> > * There should be a button I can click on that will load a component for me to view my history of transactions
+> > > * Once a bill I am associated with is settled it will be added to my transaction history
+> > > > * So that I am able to view the amount of money previously spent on bills
+
 ****
