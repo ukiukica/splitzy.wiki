@@ -1,0 +1,30 @@
+## Splash Page
+> * GET `/api/`
+
+## Bills
+> * GET `/api/bills`
+> * POST `/api/bills`
+> * PUT `/api/bills/:id`
+> * DELETE `/api/bills/:id`
+
+## Comments
+> * GET `/api/comments`
+> * POST `/api/comments`
+> * PUT `/api/comments/:id`
+> * DELETE `/api/comments/:id`
+
+## Friends
+> * GET `/api/friends`
+> * POST `/api/friends`
+> * DELETE `/api/friends/:id`
+
+## Search
+> * GET `/api/users`
+
+## BONUS - Transactions
+> * GET `/api/transactions`
+> * POST `/api/transactions`
+> * DELETE `/api/transactions/:id`
+
+
+
