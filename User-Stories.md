@@ -37,8 +37,13 @@
 **Comments**
 > * As a logged in user, I should be able to view, create, edit, and delete comments associated with a bill.
 > > * When I click on a bill, I should be able to view a comment text box to add a comment as well as the already existing comments.
+> > > * As the user who made the comment there should be an edit and delete button available to me
+> > > > * So that I can make changes to comments I've made or remove them if I no longer want my comment visible.
 
 
 **Friends**
-
+> * As a logged in user, I should be able to add another user as a friend
+> > * There should be a button available to me to click and add a user as a friend
+> > > * Once a user is a friend there should be a button I can click to remove that person from my friends list
+> > > > * So that I am able to have other users I am splitting bills with available to me in my friends list
 ****
