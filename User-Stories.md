@@ -46,4 +46,11 @@
 > > * There should be a button available to me to click and add a user as a friend
 > > > * Once a user is a friend there should be a button I can click to remove that person from my friends list
 > > > > * So that I am able to have other users I am splitting bills with available to me in my friends list
+
+**Transaction History**
+> * As a logged in user, I can view a list of my transactions and bills
+> > * Once I create a new bill to split it will be added to my transaction history
+> > > * Once I settle a bill it will be updated on my list of transaction history
+> > > > * I should be able to remove items from my transaction history I no longer want available
+> > > > > * So that I am able to view my past transactions and remove any I no longer need available to view
 ****
