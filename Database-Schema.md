@@ -1,4 +1,4 @@
-![DB Schema_2 0](https://user-images.githubusercontent.com/98477390/175403704-e4c0da41-eb0c-4ac6-8c2f-4aea1026dd1e.png)
+![DB Schema_3 0](https://user-images.githubusercontent.com/98477390/175743486-0d4e8464-7526-4e25-a2fc-60bd08f0592f.png)
 
 ##  `users`
 
@@ -7,8 +7,9 @@
 | id | integer | not null, primary key |
 | first_name | string(50) | not null |
 | last_name | string(50) | not null |
+| username | string(40) | not null |
 | email | string(100) | not null, unique |
-| password | string(20) | not null, BINARY |
+| hashed_password | string(20) | not null, BINARY |
 | created_at | date | not null |
 | updated_at | date | not null |
 
