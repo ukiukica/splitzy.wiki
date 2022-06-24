@@ -5,10 +5,10 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| first_name | string | not null |
-| last_name | string | not null |
-| email | string | not null, unique |
-| password | string | not null, BINARY |
+| first_name | string(50) | not null |
+| last_name | string(50) | not null |
+| email | string(100) | not null, unique |
+| password | string(20) | not null, BINARY |
 | created_at | date | not null |
 | updated_at | date | not null |
 
@@ -19,7 +19,7 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| label | string | not null |
+| label | string(100) | not null |
 | amount | float | not null |
 | settled | boolean | defaultValue: false |
 | created_at | date | not null |
@@ -32,7 +32,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | bill_id | integer | not null, foreign key |
-| content | string | not null |
+| content | string(2000) | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
 
