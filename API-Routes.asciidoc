@@ -20,6 +20,7 @@
 
 ## Search
 > * GET `/api/users`
+> * POST `/api/search`
 
 ## BONUS - Transactions
 > * GET `/api/transactions`
