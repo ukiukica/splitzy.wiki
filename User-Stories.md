@@ -17,14 +17,14 @@
 > > > * I would like the website to inform me of the validations I failed to pass.
 
 **Demo User**
-> * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+> * As an unregistered and unauthorized user, I would like a visible button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 > > * When I'm on either the /signup or /login pages:
 > > > * I can click on a Demo User button to log me in and allow me access as a normal user.
 > > > > * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 **Sign Out**
-> * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-> > * While on any page of the site (except About Us page):
+> * As a logged in user, I want to log out via log out button on the navigation bar.
+> > * While on any page of the site:
 > > > * I can log out of my account and be redirected to the home page.
 > > > > * So that I can easily log out to keep my information secure.
 
