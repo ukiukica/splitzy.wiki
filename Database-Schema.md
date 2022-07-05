@@ -33,8 +33,8 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
-| bill_id | integer | not null, foreign key |
+| user_id | integer | foreign key |
+| bill_id | integer | foreign key |
 | content | string(2000) | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
@@ -47,8 +47,8 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
-| bill_id | integer | not null, foreign key |
+| user_id | integer | foreign key |
+| bill_id | integer | foreign key |
 | amount | float | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
@@ -60,8 +60,8 @@
 
 | column name | data type | details |
 | ------- | --- | --- |
-| user_id | integer | not null, foreign key |
-| bill_id | integer | not null, foreign key |
+| user_id | integer | foreign key |
+| bill_id | integer | foreign key |
 
 * `user_id` references `Users` table
 * `bill_id` references `Bills` table
@@ -70,8 +70,8 @@
 
 | column name | data type | details |
 | ------- | --- | --- |
-| friend_id | integer | not null, foreign key |
-| friended_id | integer | not null, foreign key |
+| friend_id | integer | foreign key |
+| friended_id | integer | foreign key |
 
 * `friend_id` references `Users` table
 * `friended_id` references `Users` table
