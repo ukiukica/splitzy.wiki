@@ -62,7 +62,6 @@
 | ------- | --- | --- |
 | user_id | integer | not null, foreign key |
 | bill_id | integer | not null, foreign key |
-| amount | float | not null |
 
 * `user_id` references `Users` table
 * `bill_id` references `Bills` table
