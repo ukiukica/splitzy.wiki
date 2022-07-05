@@ -1,4 +1,6 @@
-![DB Schema_3 0](https://user-images.githubusercontent.com/98477390/175743486-0d4e8464-7526-4e25-a2fc-60bd08f0592f.png)
+
+![DB Schema_4 0](https://user-images.githubusercontent.com/98477390/177250374-631757c1-4143-4dff-9555-49d43865a3cd.png)
+
 
 ##  `users`
 
